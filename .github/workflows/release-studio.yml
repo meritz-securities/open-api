@@ -201,7 +201,7 @@ jobs:
           Windows 빌드는 러너의 자동 검사(CLI·MCP·HTTP·격리 워커)만 통과했으며 화면 동작은 베타 의견으로 받습니다.
           체크섬은 `SHA256SUMS.txt` 와 대조하십시오.
           EOF
-      - uses: softprops/action-gh-release@efb35369e0ad2afab669f228072c1b0d510eae64 # v3.0.3
+      - uses: softprops/action-gh-release@8a0cd651e5b2365bd640854a3fa5dfc70e4875f3 # v3.0.4
         with:
           name: Strategy Studio ${{ github.ref_name }} (베타)
           prerelease: true
