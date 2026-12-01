@@ -61,7 +61,7 @@ jobs:
         working-directory: strategy-studio/studio
         run: npm ci && npm run build
 
-      - uses: astral-sh/setup-uv@37802adc94f370d6bfd71619e3f0bf239e1f3b78 # v7.6.0
+      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
       - name: 핀 빌드 환경 (Apple 칩 — build_native.py 가 핀과 정확히 같은지 검사한다)
         if: ${{ matrix.pinned }}
         working-directory: strategy-studio
@@ -133,7 +133,7 @@ jobs:
         shell: bash
         run: npm ci && npm run build
 
-      - uses: astral-sh/setup-uv@37802adc94f370d6bfd71619e3f0bf239e1f3b78 # v7.6.0
+      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
         with:
           python-version: "3.11"
       - name: 빌드 환경 (uv.lock — PyInstaller·pywebview 포함)
